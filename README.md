@@ -1,7 +1,8 @@
 # 📊 Netflix User Satisfaction & Subscription Analysis
-Tableau Dashboard Project
 
+## Tableau Dashboard Project
 This project presents an in-depth analysis of Netflix user satisfaction, subscription behavior, device usage, and regional patterns using an interactive Tableau dashboard. The dataset contains 500 users, along with details such as subscription plans, device types, satisfaction levels, and reasons for feedback.
+![Dashboard](https://github.com/jaseelMuhammed/Netflix-Analysis/blob/main/Dashboard)
 
 ## 🚀 Project Objective
 
